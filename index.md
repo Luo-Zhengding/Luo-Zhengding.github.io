@@ -52,13 +52,19 @@ For the full publication list, see [Google Scholar](https://scholar.google.com.a
 
 **Delayless generative fixed-filter active noise control based on deep learning and Bayesian filter.** Z. Luo, D. Shi, W.-S. Gan and Q. Huang. IEEE/ACM Transactions on Audio, Speech, and Language Processing, 2024. [Project](https://github.com/Luo-Zhengding/GFANC-Bayes)
 
+<div style="clear:both;"></div>
+
 <div style="clear:both;float:left;width:32%;min-height:130px;margin:0 1.2em 1em 0;"><img src="/images/gfanc-rl.png" alt="GFANC-RL framework" style="width:100%;height:auto;"></div>
 
 **GFANC-RL: Reinforcement Learning-based Generative Fixed-Filter Active Noise Control.** Z. Luo, H. Ma and W.-S. Gan. Neural Networks, 2024, 180: 106687. [Project](https://github.com/Luo-Zhengding/GFANC-RL)
 
+<div style="clear:both;"></div>
+
 <div style="clear:both;float:left;width:32%;min-height:130px;margin:0 1.2em 1em 0;"><img src="/images/anc-window-setup.png" alt="Experimental setup of the ANC window" style="width:100%;height:auto;"></div>
 
 **Real-time implementation and explainable AI analysis of delayless CNN-based selective fixed-filter active noise control.** Z. Luo, D. Shi, W.-S. Gan, et al. Mechanical Systems and Signal Processing, 2024, 214: 111364. [Project](https://github.com/Luo-Zhengding/SFANC-Window)
+
+<div style="clear:both;"></div>
 
 <div style="clear:both;float:left;width:32%;min-height:130px;margin:0 1.2em 1em 0;"><img src="/images/gfanc-icassp.png" alt="GFANC framework" style="width:100%;height:auto;"></div>
 
