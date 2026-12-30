@@ -8,7 +8,7 @@ Zhengding Luo is a Schmidt AI in Science Postdoctoral Fellow at Nanyang Technolo
 
 ## Research interests
 
-Acoustic Signal Processing; Active Noise Control; Spatial Audio LLM.
+Acoustic Signal Processing; Artificial Intelligence for Active Noise Control (AI-ANC); Spatial Audio LLM.
 
 
 
@@ -34,28 +34,43 @@ For the full publication list, see [Google Scholar](https://scholar.google.com.a
 
 ### Spatial Audio LLM
 
-<img src="/images/sail.png" alt="SAIL framework" width="320">
+<div style="float:left;width:32%;margin:0 1.2em 1em 0;"><img src="https://raw.githubusercontent.com/Luo-Zhengding/MovingListenerBench/main/assets/figures/benchmark-highlights.png" alt="MovingListenerBench highlights" style="width:100%;height:auto;"><img src="https://raw.githubusercontent.com/Luo-Zhengding/MovingListenerBench/main/assets/figures/task-overview.png" alt="MovingListenerBench task overview" style="width:100%;height:auto;margin-top:.4em;"></div>
+
+**MovingListenerBench: Spatial Audio Reasoning When the Source, the Listener, or Both Move.** **Zhengding Luo**, Haowen Li, Haozhe Ma, Yanghao Zhou, Boxiang Wang, Yang Xiao, Wenwu Wang, and Woon-Seng Gan. arXiv preprint, 2026. [Paper](https://arxiv.org/abs/2612.19604) · [Project](https://github.com/Luo-Zhengding/MovingListenerBench)
+
+<div style="clear:both;"></div>
+
+<div style="float:left;width:32%;min-height:130px;margin:0 1.2em 1em 0;"><img src="/images/sail.png" alt="SAIL framework" style="width:100%;height:auto;"></div>
 
 **SAIL: Spatial Audio Intelligence with Large Language Models via Disentangled Acoustic-Spatial Encoding and Dual-Stream Q-Former.** **Zhengding Luo**, Jingsong Wu, Haozhe Ma, Yanghao Zhou, Woon-Seng Gan and Wenwu Wang. arXiv preprint, 2026. [Paper](https://arxiv.org/abs/2609.34347) · [Project](https://github.com/Luo-Zhengding/SAIL)
 
+<div style="clear:both;"></div>
 
 ### Artificial Intelligence for Active Noise Control (AI-ANC)
 
-<img src="/images/gfanc-bayes.png" alt="GFANC-Bayes framework" width="320">
+<div style="clear:both;float:left;width:32%;min-height:130px;margin:0 1.2em 1em 0;"><img src="/images/gfanc-bayes.png" alt="GFANC-Bayes framework" style="width:100%;height:auto;"></div>
 
 **Delayless generative fixed-filter active noise control based on deep learning and Bayesian filter.** Z. Luo, D. Shi, W.-S. Gan and Q. Huang. IEEE/ACM Transactions on Audio, Speech, and Language Processing, 2024. [Project](https://github.com/Luo-Zhengding/GFANC-Bayes)
 
-<img src="/images/gfanc-rl.png" alt="GFANC-RL framework" width="320">
+<div style="clear:both;"></div>
+
+<div style="clear:both;float:left;width:32%;min-height:130px;margin:0 1.2em 1em 0;"><img src="/images/gfanc-rl.png" alt="GFANC-RL framework" style="width:100%;height:auto;"></div>
 
 **GFANC-RL: Reinforcement Learning-based Generative Fixed-Filter Active Noise Control.** Z. Luo, H. Ma and W.-S. Gan. Neural Networks, 2024, 180: 106687. [Project](https://github.com/Luo-Zhengding/GFANC-RL)
 
-<img src="/images/anc-window-setup.png" alt="Experimental setup of the ANC window" width="320">
+<div style="clear:both;"></div>
+
+<div style="clear:both;float:left;width:32%;min-height:130px;margin:0 1.2em 1em 0;"><img src="/images/anc-window-setup.png" alt="Experimental setup of the ANC window" style="width:100%;height:auto;"></div>
 
 **Real-time implementation and explainable AI analysis of delayless CNN-based selective fixed-filter active noise control.** Z. Luo, D. Shi, W.-S. Gan, et al. Mechanical Systems and Signal Processing, 2024, 214: 111364. [Project](https://github.com/Luo-Zhengding/SFANC-Window)
 
-<img src="/images/gfanc-icassp.png" alt="GFANC framework" width="320">
+<div style="clear:both;"></div>
+
+<div style="clear:both;float:left;width:32%;min-height:130px;margin:0 1.2em 1em 0;"><img src="/images/gfanc-icassp.png" alt="GFANC framework" style="width:100%;height:auto;"></div>
 
 **Deep generative fixed-filter active noise control.** Z. Luo, D. Shi, X. Shen, J. Ji and W.-S. Gan. ICASSP, 2023. [Project](https://github.com/Luo-Zhengding/GFANC-Generative-fixed-filter-active-noise-control)
+
+<div style="clear:both;"></div>
 
 ## Publications
 
