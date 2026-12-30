@@ -7,7 +7,7 @@ description: &description "Academic homepage of Zhengding Luo"
 url: "https://luo-zhengding.github.io"
 baseurl: ""
 repository: "Luo-Zhengding/Luo-Zhengding.github.io"
-author: {name: "Zhengding Luo", bio: "Schmidt AI in Science Postdoctoral Fellow", location: "Singapore", employer: "Nanyang Technological University", github: "Luo-Zhengding", avatar: "profile.png", googlescholar: "https://scholar.google.com.au/citations?user=NJnJeyoAAAAJ&hl=en"}
+author: {name: "Zhengding Luo", bio: "Schmidt AI in Science Postdoctoral Fellow", location: "Singapore", employer: "Nanyang Technological University", github: "Luo-Zhengding", avatar: "profile.jpg", googlescholar: "https://scholar.google.com.au/citations?user=NJnJeyoAAAAJ&hl=en"}
 publication_category:
   books:
     title: 'Books'
@@ -88,9 +88,17 @@ analytics:
 # Reading Files
 include:
   - .htaccess
-  - _pages
+  
   - files
 exclude:
+  - _pages
+  - _posts
+  - _publications
+  - _portfolio
+  - _talks
+  - _teaching
+  - _drafts
+  
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
