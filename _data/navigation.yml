@@ -1,1 +1,1 @@
-main: [{title: "Homepage", url: "/"}, {title: "Research", url: "/#research-interests"}, {title: "Publications", url: "/#selected-publications"}]
+main: []
