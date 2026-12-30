@@ -4,13 +4,13 @@ title: "Zhengding Luo"
 author_profile: true
 ---
 
-Zhengding Luo is a Schmidt AI in Science Postdoctoral Fellow at Nanyang Technological University, Singapore. Zhengding received a PhD from NTU in 2025 and a master's degree from Peking University in 2021.
+Zhengding Luo is a Schmidt AI in Science Postdoctoral Fellow at Nanyang Technological University, Singapore. She received her PhD from NTU in 2025 under the supervision of Prof. Woon-Seng Gan and her master's degree from Peking University in 2021 under the supervision of Prof. Yuesheng Zhu.
 
 ## Research interests
 
 Acoustic Signal Processing; Active Noise Control; Spatial Audio LLM.
 
-Focus areas: Spatial Audio LLM; Artificial Intelligence for Active Noise Control (AI-ANC).
+
 
 ## Scholarships and awards
 
@@ -32,14 +32,14 @@ Focus areas: Spatial Audio LLM; Artificial Intelligence for Active Noise Control
 
 For the full publication list, see [Google Scholar](https://scholar.google.com.au/citations?user=NJnJeyoAAAAJ&hl=en).
 
+### Spatial Audio LLM
+
 <img src="/images/sail.png" alt="SAIL framework" width="320">
 
 **SAIL: Spatial Audio Intelligence with Large Language Models via Disentangled Acoustic-Spatial Encoding and Dual-Stream Q-Former.** **Zhengding Luo**, Jingsong Wu, Haozhe Ma, Yanghao Zhou, Woon-Seng Gan and Wenwu Wang. arXiv preprint, 2026. [Paper](https://arxiv.org/abs/2609.34347) · [Project](https://github.com/Luo-Zhengding/SAIL)
 
 
-<img src="/images/iclr-sasr.png" alt="Self-adaptive reward shaping" width="320">
-
-**Highly Efficient Self-Adaptive Reward Shaping for Reinforcement Learning.** H. Ma*, Z. Luo*, T. Leung, et al. ICLR, 2025. (*Co-first authors*) [Paper](https://arxiv.org/abs/2408.03029) [Project](https://github.com/mahaozhe/SASR)
+### Artificial Intelligence for Active Noise Control (AI-ANC)
 
 <img src="/images/gfanc-bayes.png" alt="GFANC-Bayes framework" width="320">
 
@@ -49,7 +49,7 @@ For the full publication list, see [Google Scholar](https://scholar.google.com.a
 
 **GFANC-RL: Reinforcement Learning-based Generative Fixed-Filter Active Noise Control.** Z. Luo, H. Ma and W.-S. Gan. Neural Networks, 2024, 180: 106687. [Project](https://github.com/Luo-Zhengding/GFANC-RL)
 
-<img src="/images/sfanc-window.png" alt="SFANC-Window framework" width="320">
+<img src="/images/anc-window-setup.png" alt="Experimental setup of the ANC window" width="320">
 
 **Real-time implementation and explainable AI analysis of delayless CNN-based selective fixed-filter active noise control.** Z. Luo, D. Shi, W.-S. Gan, et al. Mechanical Systems and Signal Processing, 2024, 214: 111364. [Project](https://github.com/Luo-Zhengding/SFANC-Window)
 
