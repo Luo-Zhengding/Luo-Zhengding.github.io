@@ -10,7 +10,12 @@ Zhengding Luo is a Schmidt AI in Science Postdoctoral Fellow at Nanyang Technolo
 
 Acoustic Signal Processing; Artificial Intelligence for Active Noise Control (AI-ANC); Spatial Audio LLM.
 
+## Work and internship experience
 
+- Jul 2026–present: Schmidt AI in Science Postdoctoral Fellow, Nanyang Technological University.
+- May 2025–Jul 2026: AI Algorithm Researcher, PERSOL SINGAPORE.
+- Jul 2020–Sep 2020: Research Intern, Microsoft Asia - Cloud+AI Department.
+- May 2020–Jul 2020: Research Intern, Alibaba Group - Alipay Biometrics Department.
 
 ## Scholarships and awards
 
